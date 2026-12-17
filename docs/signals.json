@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:54:51-03:00",
+ "generated_at": "2026-12-17T15:37:03-03:00",
  "last_bar": "2026-12-16",
  "default_period": 20,
  "results": {
@@ -198,6 +198,17 @@
    "dist": -4.63,
    "age": 7,
    "flip_date": "2026-12-07",
+   "date": "2026-12-16",
+   "period": 20
+  },
+  "RENT3": {
+   "trend": -1,
+   "line": 30.6925,
+   "close": 28.12,
+   "chg": -0.6,
+   "dist": -8.38,
+   "age": 10,
+   "flip_date": "2026-12-02",
    "date": "2026-12-16",
    "period": 20
   },
