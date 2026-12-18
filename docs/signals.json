@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T19:27:20-03:00",
+ "generated_at": "2026-12-18T15:21:20-03:00",
  "last_bar": "2026-12-17",
  "default_period": 20,
  "results": {
@@ -143,6 +143,17 @@
    "dist": -4.71,
    "age": 3,
    "flip_date": "2026-12-14",
+   "date": "2026-12-17",
+   "period": 20
+  },
+  "EMBJ3": {
+   "trend": 1,
+   "line": 107.42,
+   "close": 110.93,
+   "chg": -0.87,
+   "dist": 3.27,
+   "age": 11,
+   "flip_date": "2026-12-02",
    "date": "2026-12-17",
    "period": 20
   },
@@ -845,6 +856,7 @@
   "SBSP3",
   "ABEV3",
   "WEGE3",
+  "EMBJ3",
   "EQTL3",
   "ENEV3",
   "RDOR3",
