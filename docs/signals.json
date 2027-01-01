@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T17:40:35-03:00",
+ "generated_at": "2026-12-31T23:05:29-03:00",
  "last_bar": "2026-12-30",
  "default_period": 20,
  "results": {
@@ -286,6 +286,17 @@
    "dist": -4.39,
    "age": 3,
    "flip_date": "2026-12-23",
+   "date": "2026-12-30",
+   "period": 20
+  },
+  "BBDC3": {
+   "trend": -1,
+   "line": 13.239,
+   "close": 12.96,
+   "chg": 0.47,
+   "dist": -2.11,
+   "age": 16,
+   "flip_date": "2026-12-04",
    "date": "2026-12-30",
    "period": 20
   },
