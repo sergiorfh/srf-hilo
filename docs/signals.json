@@ -1,8 +1,19 @@
 {
- "generated_at": "2027-01-01T17:59:34-03:00",
+ "generated_at": "2027-01-01T23:11:24-03:00",
  "last_bar": "2026-12-30",
  "default_period": 20,
  "results": {
+  "VALE3": {
+   "trend": -1,
+   "line": 57.0585,
+   "close": 54.06,
+   "chg": -1.42,
+   "dist": -5.26,
+   "age": 29,
+   "flip_date": "2026-11-16",
+   "date": "2026-12-30",
+   "period": 20
+  },
   "ITUB4": {
    "trend": -1,
    "line": 39.972,
